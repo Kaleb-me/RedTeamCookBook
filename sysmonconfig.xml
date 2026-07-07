@@ -424,6 +424,7 @@
 	<RuleGroup name="" groupRelation="or">
 		<ImageLoad onmatch="include">
 			<ImageLoaded condition="end with">System.Management.Automation.dll</ImageLoaded>
+			<ImageLoaded condition="end with">System.Management.Automation.ni.dll</ImageLoaded>
 		</ImageLoad>
 	</RuleGroup>
 
